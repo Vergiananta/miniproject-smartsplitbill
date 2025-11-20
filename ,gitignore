@@ -1,0 +1,7 @@
+.env
+.idea/*
+.vscode/*
+.venv
+services/__pycache__/*
+utils/__pycache__/*
+core/__pycache__/*
